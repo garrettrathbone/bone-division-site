@@ -1,0 +1,31 @@
+@font-face { font-family: Toy; src: url(img/toy.ttf); font-display: swap; }
+:root { --ink: #3a2413; --wood: #eac68e; --wood2: #d9a964; --sky: #7bccf5; --sea: #1c5f9c; --paper: #fffaf1; --orange: #c9560f; --blue: #1f5fae; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 18px/1.6 system-ui, sans-serif; }
+a { color: var(--blue); }
+h1, h2, .sign, nav a { font-family: Toy, system-ui, sans-serif; line-height: 1.15; }
+header { background: linear-gradient(var(--sky), #bfe7fb); padding: 0 1.25rem 3rem; text-align: center; }
+.sign { display: inline-block; margin: 0 auto 1.5rem; padding: 2.2rem 2.5rem 1.4rem; font-size: clamp(2.4rem, 9vw, 4.5rem); color: var(--ink); text-decoration: none; background: linear-gradient(var(--wood), var(--wood2)); border-radius: 0 0 18px 18px; box-shadow: 0 7px 0 #a87a40; }
+.small .sign { font-size: 1.7rem; padding: 1rem 1.6rem .7rem; margin: 0; }
+.small { padding-bottom: 1.5rem; }
+header p { font-size: 1.25rem; max-width: 34rem; margin: 0 auto 1.25rem; }
+.soon { display: inline-block; font-family: Toy, system-ui, sans-serif; font-size: 1.2rem; color: #fff; background: var(--orange); padding: .7rem 1.4rem; border-radius: 12px; box-shadow: 0 5px 0 #8d3a07; }
+main { max-width: 60rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+main.words { max-width: 42rem; }
+h1 { font-size: 2.1rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.5rem; margin: 2.2rem 0 .5rem; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2rem; }
+.pair h2 { margin-top: .9rem; }
+.pair p { margin: 0; }
+img { display: block; width: 100%; height: auto; border-radius: 14px; border: 5px solid var(--wood); }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .6rem .75rem .6rem 0; border-bottom: 1px solid #dccdb4; }
+.scroll { overflow-x: auto; }
+li { margin: .35rem 0; }
+mark { background: #ffd84d; padding: 0 .2em; }
+footer { background: var(--sea); color: #fff; padding: 1.75rem 1.25rem; text-align: center; }
+nav a { color: #fff; margin: 0 .8rem; display: inline-block; padding: .4rem 0; }
+footer p { margin: .75rem 0 0; font-size: .95rem; }
+.bd { background: #ffc61a; padding: 0 1.25rem; }
+.bd a { display: inline-flex; align-items: center; gap: .55rem; min-height: 46px; color: #16130d; font-weight: 750; text-decoration: none; }
+.bd a:hover { text-decoration: underline; }
